@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --color-primario: #2c3e50;
+    --color-secundario: #f4f7f6;
+    --color-activo: #2980b9;
+    --color-desactivo: #7f8c8d;
+    --color-texto: #333333;
+    --fuente-titulos: 'Montserrat', sans-serif;
+    --fuente-cuerpo: 'Roboto', sans-serif;
+    --borde-radio: 13px;
+    --box-shadow: 36px 36px 0px #FFFACD;
+}
+
+body {
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    font-family: var(--fuente-cuerpo);
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: var(--borde-radio);
+    box-shadow: var(--box-shadow);
+    border: 1px solid #000;
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    color: var(--color-primario);
+}
+
+nav {
+    background-color: var(--color-primario);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--color-activo);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 2px solid var(--color-secundario);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: var(--color-secundario);
+    margin: 10px 0;
+    padding: 10px;
+    border-left: 5px solid var(--color-activo);
+    border-radius: 5px;
+}
+
+img {
+    border-radius: 50%;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    border: 3px solid var(--color-primario);
+}
